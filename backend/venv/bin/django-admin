@@ -1,0 +1,8 @@
+#!/bin/sh
+'''exec' "/Users/macbookair2024/Library/Mobile Documents/com~apple~CloudDocs/Documents/Tandon Masters/CS 6063 - SE /GitHub/Repository/team2-mon-spring26/backend/venv/bin/python3" "$0" "$@"
+' '''
+import sys
+from django.core.management import execute_from_command_line
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(execute_from_command_line())
